@@ -1,5 +1,5 @@
 /* =========================================================
-   인천-부천 1등 정마담 — shared stylesheet
+   인천셔츠룸-정마담 — shared stylesheet
    Deep rose-black + hot pink / baby pink neon · mobile-first
    ========================================================= */
 :root {
@@ -664,3 +664,17 @@ button.chip.active {
   margin: 0 auto 12px;
 }
 .review-submit .btn { margin-top: 4px; }
+
+/* ---------- area section lead ---------- */
+.section-lead {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #f1d6e4;
+}
+.section-lead a {
+  color: var(--pink-soft);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
