@@ -128,19 +128,26 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--pink); outline
 /* ---------- hero (index) ---------- */
 .hero { margin-top: 14px; }
 .hero-photo {
+  width: 100%;
+  /* 9:16 full-body portrait (756x1344): cap the frame so the entire head-to-toe
+     shot always fits inside the viewport height without cropping (max 460px wide) */
+  max-width: min(100%, 460px, calc(78vh * 0.5625));
+  margin: 0 auto;
   border-radius: 26px;
   overflow: hidden;
-  border: 1px solid var(--line-strong);
-  box-shadow: 0 18px 46px rgba(255, 70, 160, 0.22);
-  background: var(--card);
+  border: 1px solid rgba(255, 150, 205, 0.55);
+  box-shadow: 0 0 0 1px rgba(255, 105, 180, 0.18), 0 18px 46px rgba(255, 70, 160, 0.3);
+  background: #140910;
 }
 .hero-photo img {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 4;
-  max-height: 640px;
-  object-fit: cover;
-  object-position: center 18%;
+  height: auto;
+  max-height: 78vh;
+  object-fit: contain;
+  object-position: top center;
+  margin: 0 auto;
+  background: #140910;
 }
 .hero-body {
   margin-top: 14px;
