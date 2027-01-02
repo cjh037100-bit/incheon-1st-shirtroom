@@ -678,3 +678,57 @@ button.chip.active {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* ---------- 이용 가이드 · 안내 게시판 (2027-01-02) ---------- */
+.board-count { font-size: 12.5px; color: var(--pink); font-weight: 700; margin: 0 0 10px; }
+.board-list { display: grid; gap: 12px; }
+.board-item {
+  display: block;
+  text-decoration: none;
+  background: linear-gradient(180deg, rgba(45, 18, 38, 0.92), rgba(29, 16, 27, 0.94));
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  padding: 18px;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+.board-item:hover {
+  border-color: var(--pink);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(255, 70, 160, 0.16);
+}
+.board-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.board-date {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--pink-soft);
+  background: rgba(255, 105, 180, 0.14);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+.board-chip {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #ff99cf, #eb3f9c);
+  border-radius: 999px;
+  padding: 3px 10px;
+  box-shadow: 0 4px 12px rgba(255, 65, 165, 0.35);
+}
+.board-item h3 { font-size: 17px; color: var(--pink-soft); line-height: 1.4; margin-bottom: 6px; }
+.board-item p { font-size: 14px; color: #f3dce8; }
+.board-more { display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 800; color: var(--pink); }
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.article-meta time { color: var(--pink-soft); }
+.card .btn { margin-top: 4px; }
+.breadcrumb a { color: var(--muted); }
